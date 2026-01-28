@@ -1,0 +1,132 @@
+body{
+    background-image: url(sviZADACI/pozadinaa.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: inter;
+}
+
+.heder{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 86px;
+    margin: 50px;
+}
+
+a{
+    display: inline-flex;
+    padding: 15px 60px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(90deg, #BC7C8E 0%, #B75A54 45.67%, #82A3FC 98.08%);
+
+    color: #FFF;
+    font-family:inter;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration: none;
+
+}
+
+a:hover{
+    color: #75B9FF;
+    transition: 0.25s;
+}
+
+.hero{
+    display: inline-flex;
+    padding:0PX  427px 120px 100px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 37px;
+}
+
+h1{
+    color: #000;
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    font-family: RuzicaDulic;
+    font-size: 110px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 30px;
+}
+
+h2{
+    color: #000;
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    font-family: Inter;
+    font-size: 70px;
+    font-style: italic;
+    font-weight: 200;
+    line-height: normal;
+    margin: 0;
+}
+
+.slike{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    align-self: stretch;
+    margin-top: 100px;
+}
+
+.omeninaslov{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px;
+}
+
+.omenip{
+    display: flex;
+    padding: 5px 300px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.vjz{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+}
+.vjezba{
+    display: flex;
+    width: 1508px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.txt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #000;
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    font-family: Inter;
+    font-size: 50px;
+    font-style: italic;
+    font-weight: 200;
+    line-height: normal;
+}
+
+img .slke{
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    gap: 100px;
+    align-self:stretch;
+    
+}
